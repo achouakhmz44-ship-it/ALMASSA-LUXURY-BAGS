@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>ALMASSA LUXURY BAGS</title>
+
+<style>
+
+body{
+    margin:0;
+    padding:0;
+    font-family:Arial;
+    background-image:url("https://i.pinimg.com/736x/25/c5/d4/25c5d4df7cfd80f86eb7767efcb688bd.jpg");
+    background-size:cover;
+    background-position:center;
+    background-attachment:fixed;
+    color:white;
+}
+
+.btn{
+    display:inline-block;
+    padding:12px 25px;
+    background: linear-gradient(145deg, #ffffff, #e6e6e6);
+    color:black;
+    text-decoration:none;
+    border-radius:10px;
+    font-weight:bold;
+    border:1px solid #ddd;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    transition:0.3s ease;
+}
+
+.btn:hover{
+    transform: scale(1.05);
+    box-shadow: 0 8px 20px rgba(255,255,255,0.4);
+    background: #fff;
+}
+
+/* العنوان */
+
+h1{
+    text-align:center;
+    font-size:60px;
+    margin-top:50px;
+    letter-spacing:4px;
+    text-shadow:0 0 10px rgb(238, 230, 230);
+}
+
+/* كامل العناصر */
+.container{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:35px;
+    margin-top:40px;
+    margin-bottom:40px;
+}
+
+/* البوكسات */
+.box{
+    width:320px;
+    padding:25px;
+    border-radius:20px;
+    background:rgba(0,0,0,0.45);
+    backdrop-filter:blur(7px);
+    box-shadow:0 0 15px rgba(255,255,255,0.2);
+    text-align:center;
+}
+
+/* الخانات */
+input,select{
+    width:90%;
+    padding:11px;
+    margin-top:12px;
+    border:none;
+    border-radius:8px;
+    background:rgba(255,255,255,0.15);
+    color:white;
+}
+
+/* الكتابة داخل الخانات */
+input::placeholder{
+    color:white;
+}
+
+/* الأزرار */
+button{
+    width:95%;
+    padding:11px;
+    margin-top:15px;
+    border:none;
+    border-radius:8px;
+    background:white;
+    color:black;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+/* الصاك */
+.product{
+    width:370px;
+    padding:25px;
+    border-radius:20px;
+    background:rgba(0,0,0,0.45);
+    backdrop-filter:blur(7px);
+    text-align:center;
+    box-shadow:0 0 15px rgba(255,255,255,0.2);
+}
+
+.product img{
+    width:250px;
+    border-radius:15px;
+    margin-bottom:15px;
+}
+
+</style>
+</head>
+
+<body>
+
+
+ 
+<div class="back">
+    <a href="index.html" class="btn">Back to Home</a>
+</div>
+
+<!-- TITLE -->
+<h1>ALMASSA LUXURY BAGS</h1>
+
+<div class="container">
+
+    <!-- LOGIN -->
+    <div class="box">
+
+        <h2>LOG IN TO ORDER</h2>
+
+        <input type="text" placeholder="Email ou Username">
+
+        <input type="password" placeholder="Mot de passe">
+
+        <button>Se connecter</button>
+
+        <p style="margin-top:15px; font-size:13px;">
+            If you don't have an account, sign up for a new one here.<br>
+        ------>>>  look dawn
+                                
+        </p>
+
+    </div>
+
+    <!-- CREATE ACCOUNT -->
+    <div class="box">
+
+        <h2>Create Account</h2>
+
+        <input type="text" placeholder="Prénom + Nom">
+
+        <input type="number" placeholder="Age">
+
+        <input type="date">
+
+        <input type="text" placeholder="Phone number">
+
+        <input type="email" placeholder="Email">
+
+        <input type="password" placeholder="Password">
+
+        <select>
+            <option>Sex</option>
+            <option>Male</option>
+            <option>Female</option>
+        </select>
+
+        <button>Create Account</button>
+
+    </div>
+
+    <!-- PRODUCT -->
+    <div class="product">
+
+        <img src="https://i.pinimg.com/736x/64/c1/78/64c17862f4dce82cb419d2f3a87a9ab0.jpg">
+
+        <p><b>RF:</b> 757IKNF87</p>
+
+        <p><b>PRIX:</b> 14500 DA</p>
+
+        <p>
+            COULEUR:
+            <select>
+                <option>BEIGE</option>
+                <option>ROSE</option>
+                <option>BLANC</option>
+            </select>
+        </p>
+
+        <input type="text" placeholder="NAME">
+
+        <input type="text" placeholder="ADRESS">
+
+        <input type="text" placeholder="RF:">
+
+        <input type="text" placeholder="NUMBER PHONE">
+
+        <button>COMMANDE</button>
+
+    </div>
+
+</div>
+
+</body>
+</html>
